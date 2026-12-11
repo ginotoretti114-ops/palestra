@@ -1,6 +1,6 @@
 // Scheda PPL: lavora anche senza connessione.
 // Ogni volta che carichi una nuova versione dell'app, alza il numero qui sotto.
-const CACHE = 'scheda-ppl-v4';
+const CACHE = 'scheda-ppl-v5';
 const FILES = [
   './', './index.html', './manifest.json',
   './icon-180.png', './icon-192.png', './icon-512.png', './icon-maskable-512.png',
